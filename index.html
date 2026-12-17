@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b31"><meta name="description" content="نور القرآن — مساحة إيمانية للقرآن والأذكار والمعرفة النافعة">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>نور القرآن | رفيقك إلى الخير</title>
+</head>
+<body>
+<header class="top">
+ <a class="logo" href="#home"><span class="logoIcon">☾</span><span><b>نور القرآن</b><small>رَفِيقُكَ إِلَى الخَيْر</small></span></a>
+ <button class="hamb" id="hamb" aria-label="القائمة">☰</button>
+ <nav id="nav"><a href="#quran">القرآن</a><a href="#daily">وردك اليومي</a><a href="#library">المكتبة</a><a href="#quiz">مسابقة</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="heroGlow"></div><div class="heroText">
+  <div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <h1>نورٌ يضيء<br><span>طريق قلبك</span></h1>
+  <p>ابدأ يومك بآية، واملأ وقتك بالذكر، واجعل للقرآن مكانًا ثابتًا في يومك.</p>
+  <div class="actions"><a class="btn primary" href="#quran">ابدأ رحلتك <b>←</b></a><a class="btn outline" href="#daily">ورد اليوم</a></div>
+ </div>
+ <div class="heroVisual" aria-hidden="true"><div class="orb"></div><div class="mosque">۞</div><div class="arch"><span>﷽</span></div><i class="star s1">✦</i><i class="star s2">✧</i><i class="star s3">✦</i></div>
+ <div class="verse"><span>﴿ وَهَٰذَا كِتَابٌ أَنزَلْنَاهُ مُبَارَكٌ ﴾</span><small>سورة الأنعام · ٩٢</small></div>
+</section>
+<section class="features">
+ <a href="#quran" class="feature"><span>۞</span><b>القرآن الكريم</b><small>ابحث عن السور</small></a>
+ <a href="#daily" class="feature"><span>◉</span><b>الأذكار</b><small>وردك اليومي</small></a>
+ <a href="#library" class="feature"><span>▤</span><b>المكتبة</b><small>قصص ودروس</small></a>
+ <a href="#quiz" class="feature"><span>✧</span><b>اختبر معلوماتك</b><small>أسئلة مفيدة</small></a>
+</section>
+
+<section class="section" id="quran">
+ <div class="heading"><div><small>كَلَامُ اللهِ</small><h2>القرآن الكريم</h2></div><span class="muted">١١٤ سورة</span></div>
+ <div class="search"><span>⌕</span><input id="searchSurah" placeholder="اكتب اسم السورة للبحث..." aria-label="بحث عن سورة"></div>
+ <div id="surahGrid" class="surahs"></div>
+ <div class="notice">قائمة السور للبحث والتصفح. سيتم تفعيل نص المصحف والتلاوات الصوتية بعد ربط مصدر قرآني موثوق ومراجعة بياناته.</div>
+</section>
+
+<section class="dailyBand" id="daily"><div class="section dailyInner">
+ <div class="heading"><div><small>ذِكْرٌ وَطُمَأْنِينَة</small><h2>لحظات مع الذكر</h2></div></div>
+ <div class="dhikrBox"><div class="dhikrDecor">۞</div><small class="goldText">ذِكْرٌ تُحِبُّهُ</small><p id="dhikr">سُبْحَانَ اللهِ وَبِحَمْدِهِ</p>
+ <div class="counter"><span id="count">٠</span><small>تسبيحة</small></div>
+ <div class="dhikrActions"><button class="btn primary" id="tasbeeh">سبّح الآن +</button><button class="btn outline" id="newDhikr">ذكر آخر</button><button class="reset" id="reset">إعادة العداد</button></div></div>
+</div></section>
+
+<section class="section" id="library">
+ <div class="heading"><div><small>زَادُ المَعْرِفَة</small><h2>المكتبة الإسلامية</h2></div><span class="muted">محتوى نافع</span></div>
+ <div class="library">
+  <article class="libCard"><div class="libArt artA">۞</div><div class="libBody"><small>قصص وعِبر</small><h3>قصص الأنبياء</h3><p>مساحة لقصص الأنبياء والدروس المستفادة منها.</p></div></article>
+  <article class="libCard"><div class="libArt artB">ﷺ</div><div class="libBody"><small>السيرة النبوية</small><h3>من هدي النبي ﷺ</h3><p>تعرف على مواقف من السيرة والأخلاق النبوية.</p></div></article>
+  <article class="libCard"><div class="libArt artC">▶</div><div class="libBody"><small>مرئيات نافعة</small><h3>الفيديوهات والدروس</h3><p>أضف روابط الدروس التي تريد الرجوع إليها.</p></div></article>
+ </div>
+ <div class="addBox"><h3>أضف رابط فيديو</h3><p>أضف رابط YouTube ليُحفظ في هذا المتصفح على جهازك.</p><div class="addRow"><input id="videoInput" placeholder="https://youtube.com/..."><button class="btn primary" id="addVideo">إضافة</button></div><div id="videos"></div></div>
+</section>
+
+<section class="section quizSection" id="quiz"><div class="heading"><div><small>تَعَلَّمْ كُلَّ يَوْم</small><h2>مسابقة نور القرآن</h2></div></div>
+ <div class="quiz"><div class="quizNo">سؤال ٠١</div><h3>كم عدد سور القرآن الكريم؟</h3><div class="answers"><button data-v="114">١١٤ سورة</button><button data-v="112">١١٢ سورة</button><button data-v="120">١٢٠ سورة</button></div><p id="result" aria-live="polite"></p></div>
+</section>
+</main>
+<footer><div class="footLogo">☾ نور القرآن</div><p>اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا.</p><small>نسخة أولية قابلة للتطوير · جميع الحقوق محفوظة</small></footer>
+<script src="app.js"></script>
+</body></html>
